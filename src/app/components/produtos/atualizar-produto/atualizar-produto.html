@@ -1,0 +1,60 @@
+<h1 class="my-3 text-primary">Atualizar Produto</h1>
+<div class="card shadow">
+  <form class="m-3" (submit)="salvarProduto(); $event.preventDefault()">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="form-group">
+          <label for="nome">Nome do Produto: </label>
+          <input
+            type="text"
+            class="form-control"
+            id="nome"
+            placeholder="Digite o nome do produto"
+            name="nomeProduto"
+            [(ngModel)]="produto.nome"
+          />
+          
+        </div>
+
+        <div class="row">
+          <div class="col-md-6">
+            <div class="form-group">
+              <label for="validade">Validade do Produto: </label>
+              <input
+                type="date"
+                class="form-control"
+                id="validade"
+                name="validade"
+                [(ngModel)]="produto.validade"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6">
+            <div class="form-group">
+              <label for="preco">Preço do Produto: </label>
+              <input
+                type="number"
+                class="form-control"
+                id="preco"
+                placeholder="R$ 0.00"
+                name="preco"
+                step="0.01"
+                [(ngModel)]="produto.precoProduto"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-3">
+          <div class="col">
+            <button type="button" class="btn btn-secondary" routerLink="/produtos">Voltar</button>
+            <button type="submit" class="btn btn-success float-end">Salvar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </form>
+</div>

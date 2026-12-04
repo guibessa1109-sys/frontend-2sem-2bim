@@ -1,0 +1,27 @@
+<h1>Seja bem vindo ao curso de Angular</h1>
+<h4 class="text-danger">{{ anuncio }}</h4>
+
+<div class="row">
+  <div class="col">
+    <app-card-produto
+      [foto]="foto"
+      [nomeProduto]="nomeProduto"
+      [promocao]="promocao"
+      [idProduto]="idProduto"
+      [dataValidade]="dataValidade"
+      [precoProduto]="precoProduto"
+    ></app-card-produto
+    ><br />
+    <div class="col2">
+      <!--CARD DE TESTES-->
+      <app-card-produto
+        foto="https://imgs.search.brave.com/ceuGUrnSYqpaipl7QesNC-CCTZQu6seQUZ1EtvgGdOg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvdGh1bWJu/YWlsL2Rlc2t0b3At/NGstc3RhcnJ5LW5p/Z2h0LXNreS16ZXln/Yngzc3RpczVocmtu/LmpwZw"
+        nomeProduto="VIAGEM DE NUM SEI"
+        [promocao]="false"
+        [idProduto]="1"
+        dataValidade="2026-12-31"
+        [precoProduto]="2999.99"
+      ></app-card-produto>
+    </div>
+  </div>
+</div>

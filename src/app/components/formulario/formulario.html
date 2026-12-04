@@ -1,0 +1,87 @@
+<div class="container my-4">
+  <h2 class="mb-4">Cadastro de Alunos</h2>
+  <div class="row g-3">
+    <div class="col-12">
+      <div class="input-group">
+        <span class="input-group-text">Nome completo</span>
+        <input
+          type="text"
+          aria-label="Nome"
+          placeholder="Nome"
+          [(ngModel)]="nome"
+          class="form-control"
+        />
+        <input
+          type="text"
+          aria-label="Sobrenome"
+          placeholder="Sobrenome"
+          [(ngModel)]="sobrenome"
+          class="form-control"
+        />
+      </div>
+    </div>
+    <div class="col-md-4">
+      <label for="campoIdade" class="form-label">Idade</label>
+      <input
+        type="number"
+        class="form-control"
+        id="campoIdade"
+        placeholder="Digite sua idade"
+        [(ngModel)]="idade"
+      />
+    </div>
+    <div class="col-md-8">
+      <label for="campoCurso" class="form-label">Curso</label>
+      <input
+        type="text"
+        class="form-control"
+        id="campoCurso"
+        placeholder="Administração..."
+        [(ngModel)]="curso"
+      />
+    </div>
+    <div class="col-md-6">
+      <label for="campoEmail" class="form-label">Email</label>
+      <input
+        type="email"
+        class="form-control"
+        id="campoEmail"
+        placeholder="name@example.com"
+        aria-describedby="emailAjuda"
+        [(ngModel)]="email"
+      />
+      <div id="emailAjuda" class="form-text">
+        As informações contidas aqui não serão compartilhadas.
+      </div>
+    </div>
+    <div class="col-md-6">
+      <label for="campoCidade" class="form-label">Cidade</label>
+      <input
+        type="text"
+        class="form-control"
+        id="campoCidade"
+        placeholder="São Paulo"
+        [(ngModel)]="cidade"
+      />
+    </div>
+    <div class="col-12 d-flex gap-2">
+      <button type="button" class="btn btn-secondary" routerLink="/">Voltar</button>
+      <button type="button" class="btn btn-primary" (click)="salvarForm()">Salvar</button>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Dados do Aluno</h4>
+          <p class="card-text">Nome: {{ nome }} {{ sobrenome }}</p>
+          <p class="card-text">Idade: {{ idade }}</p>
+          <p class="card-text">Curso: {{ curso }}</p>
+          <p class="card-text">Email: {{ email }}</p>
+          <p class="card-text">Cidade: {{ cidade }}</p>
+          <button type="button" class="btn btn-outline-primary" (click)="restaurarDados()">
+            Restaurar dados
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
